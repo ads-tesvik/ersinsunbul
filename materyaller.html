@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ders Materyalleri | Dr. Ersin Sünbül</title>
+<meta name="description" content="Dr. Ersin Sünbül’ün dersleri için hazırlanmış etkileşimli soru programları: ünite testleri ve rastgele vize/final denemeleri.">
+<meta name="author" content="Dr. Ersin Sünbül">
+<link rel="canonical" href="https://ads-tesvik.github.io/ersinsunbul/materyaller.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317202e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23fbfaf7'%3EES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
+<script>
+  try { var t = localStorage.getItem('tema'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<style>
+:root{
+  --bg:#fbfaf7; --surface:#ffffff; --surface-2:#f3f1ec;
+  --ink:#17202e; --ink-2:#4a5466; --ink-3:#5f6878;
+  --line:#e4e0d8; --line-2:#d3cec3;
+  --accent:#8a2432; --link:#1d4f7a; --focus:#1d4f7a;
+  --pr-bg:#e6eef7; --pr:#1d4f7a;
+  --shadow:0 1px 2px rgba(23,32,46,.06),0 10px 28px rgba(23,32,46,.07);
+  --radius:14px;
+  --serif:"Source Serif 4","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f141b; --surface:#151c25; --surface-2:#1c2531;
+    --ink:#e8ebf0; --ink-2:#b9c2cf; --ink-3:#97a2b3;
+    --line:#263140; --line-2:#344256;
+    --accent:#e58a95; --link:#93c5f4; --focus:#93c5f4;
+    --pr-bg:#172537; --pr:#a9cdf3;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.28);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f141b; --surface:#151c25; --surface-2:#1c2531;
+  --ink:#e8ebf0; --ink-2:#b9c2cf; --ink-3:#97a2b3;
+  --line:#263140; --line-2:#344256;
+  --accent:#e58a95; --link:#93c5f4; --focus:#93c5f4;
+  --pr-bg:#172537; --pr:#a9cdf3;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.28);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 16px}
+@media (min-width:480px){.wrap{padding:0 24px}}
+@media (min-width:768px){.wrap{padding:0 32px}}
+.site-header{position:sticky;top:0;z-index:10;background:var(--bg);background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:12px;height:64px}
+.brand{font-family:var(--serif);font-weight:600;font-size:1.15rem;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
+.brand:hover{color:var(--ink)}
+.back{color:var(--ink-2);text-decoration:none;font-weight:500;font-size:.92rem;padding:8px 11px;border-radius:8px;white-space:nowrap}
+.back:hover{background:var(--surface-2);color:var(--ink)}
+.icon-btn{display:inline-grid;place-items:center;width:40px;height:40px;padding:0;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .sun{display:none}
+:root[data-theme="dark"] .theme-toggle .sun{display:block}
+:root[data-theme="dark"] .theme-toggle .moon{display:none}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .theme-toggle .sun{display:block}
+  :root:not([data-theme="light"]) .theme-toggle .moon{display:none}
+}
+.intro{padding:48px 0 8px}
+.kicker{margin:0 0 8px;font-size:.78rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.12;letter-spacing:-.015em;margin:0 0 14px}
+.lead{margin:0;max-width:70ch;color:var(--ink-2)}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:32px 0 0}
+.card{display:flex;flex-direction:column;gap:10px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.card-kicker{margin:0;font-size:.76rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.card h2{margin:0;font-family:var(--serif);font-weight:600;font-size:1.2rem;line-height:1.3}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .src{font-size:.85rem;color:var(--ink-3)}
+.btn{align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;background:var(--ink);border:1px solid var(--ink);color:var(--bg);font:500 .95rem/1.1 var(--sans);text-decoration:none}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.card.soon{background:transparent;border-style:dashed}
+.soon .card-kicker{color:var(--ink-3)}
+.how{margin:40px 0 0;padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.how h2{margin:0 0 10px;font-family:var(--serif);font-weight:600;font-size:1.2rem}
+.how ol{margin:0;padding-left:1.25em;color:var(--ink-2)}
+.how li{margin:0 0 6px}
+.site-footer{padding:36px 0 44px;color:var(--ink-3);font-size:.88rem}
+.footer-inner{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.footer-inner p{margin:0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">Dr. Ersin Sünbül</a>
+    <a class="back" href="index.html#materyaller">← Ana sayfa</a>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Koyu temaya geç" title="Tema">
+      <svg class="ic moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      <svg class="ic sun" aria-hidden="true"><use href="#i-sun"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro" aria-labelledby="baslik">
+    <p class="kicker">Ders materyalleri</p>
+    <h1 id="baslik">Etkileşimli soru programları</h1>
+    <p class="lead">Derslerde işlenen konular için hazırlanmış soru programları. Her programda ünite testleri ile vize ve final denemeleri bulunur; denemeler her açılışta ilgili ünitelerden farklı 25 soru seçer. Kayıt gerektirmez, skorlar yalnızca kendi tarayıcınızda saklanır.</p>
+  </section>
+
+  <!-- Yeni modül: bir <article class="card"> kopyalayın, başlığı ve bağlantıyı değiştirin. -->
+  <div class="cards">
+    <article class="card">
+      <p class="card-kicker">12 ünite · 240 soru</p>
+      <h2>Lojistikte Yapay Zekâ ve Talep Tahminleme</h2>
+      <p>Veri ve tahmin temelleri, geleneksel talep tahmin yöntemleri, makine öğrenmesi, yapay sinir ağları ve derin öğrenme; rota optimizasyonu, depo operasyonları ve yapay zekânın sınırları.</p>
+      <a class="btn" href="yapay-zeka-talep-tahminleme.html">Soru programını aç →</a>
+    </article>
+    <article class="card">
+      <p class="card-kicker">11 ünite · 88 soru</p>
+      <h2>Lojistik Veri Analitiği: R ile Uygulamalar</h2>
+      <p>R ile veri aktarma, temizleme ve dönüştürme; betimsel istatistik ve KPI hesaplama, ggplot2 ile görselleştirme, tahmine giriş ve otomatik raporlama.</p>
+      <a class="btn" href="lojistik-veri-analitigi.html">Soru programını aç →</a>
+    </article>
+    <article class="card">
+      <p class="card-kicker">13 ünite · 215 soru</p>
+      <h2>Uluslararası Ticarete Giriş</h2>
+      <p>Uluslararası ticaretin temelleri ve teorileri, aktörler ve kurumlar, dış ticaret işlemleri ve belgeler, teslim ve ödeme şekilleri, korumacılık, dijital ve sürdürülebilir ticaret, Türkiye’nin ticaret performansı.</p>
+      <p class="src">Ana kaynak: <i>Uluslararası Ticarete Giriş</i> (Nobel, 2026)</p>
+      <a class="btn" href="uluslararasi-ticarete-giris.html">Soru programını aç →</a>
+    </article>
+    <article class="card">
+      <p class="card-kicker">12 ünite · 270 soru</p>
+      <h2>Uluslararası Ticaretin Finansmanı</h2>
+      <p>Ödeme yöntemleri ve akreditif (UCP 600), krediler ve alacak finansmanı, kur riski ve türev ürünler, SWIFT, dijital ödemeler, blok zincir ve ticaret finansmanı açığı.</p>
+      <p class="src">Ana kaynak: <i>Uluslararası Ticaretin Finansmanı</i> (Nobel, 2026)</p>
+      <a class="btn" href="uluslararasi-ticaretin-finansmani.html">Soru programını aç →</a>
+    </article>
+    <article class="card">
+      <p class="card-kicker">14 ünite · 140 soru</p>
+      <h2>Proje Lojistiği</h2>
+      <p>Proje yaşam döngüsü, taşıma ve depolama, gümrükleme, araç ve ekipmanlar, risk ve kalite yönetimi; inşaat, enerji, afet ve altyapı projelerinde lojistik.</p>
+      <p class="src">Ana kaynak: <i>Proje Lojistiği</i> (Nobel, 2024)</p>
+      <a class="btn" href="proje-lojistigi.html">Soru programını aç →</a>
+    </article>
+    <article class="card">
+      <p class="card-kicker">12 ünite · 240 soru</p>
+      <h2>İhracatta Karbon Yönetimi ve CBAM Uygulamaları</h2>
+      <p>Karbon ayak izi, CBAM kapsamı ve raporlama yükümlülükleri, gömülü emisyon hesabı, yeşil taşımacılık, karbon fiyatlandırma ve ihracatçı KOBİ’ler için uyum stratejileri.</p>
+      <a class="btn" href="karbon-yonetimi-cbam.html">Soru programını aç →</a>
+    </article>
+    <article class="card soon">
+      <p class="card-kicker">Hazırlanıyor</p>
+      <h2>Tedarik Zinciri Risk ve Dayanıklılık Yönetimi</h2>
+    </article>
+    <article class="card soon">
+      <p class="card-kicker">Hazırlanıyor</p>
+      <h2>Yeşil Lojistik ve Tedarik Zinciri Yönetimi</h2>
+    </article>
+  </div>
+
+  <section class="how" aria-labelledby="nasil">
+    <h2 id="nasil">Nasıl kullanılır?</h2>
+    <ol>
+      <li>Çalıştığınız dersin soru programını açın ve bir ünite seçin.</li>
+      <li>Her soruda cevabınızı işaretleyin; doğru seçenek anında gösterilir.</li>
+      <li>Ünitelerden sonra vize ve final denemeleriyle kendinizi sınayın; her denemede farklı bir soru seti gelir.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 Dr. Ersin Sünbül</p>
+    <p><a href="index.html">Ana sayfa</a> · <a href="index.html#iletisim">İletişim</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, btn = document.querySelector('.theme-toggle');
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function theme() { return root.getAttribute('data-theme') || (mq && mq.matches ? 'dark' : 'light'); }
+  function sync() { btn.setAttribute('aria-label', theme() === 'dark' ? 'Açık temaya geç' : 'Koyu temaya geç'); }
+  sync();
+  btn.addEventListener('click', function () {
+    var next = theme() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('tema', next); } catch (e) {}
+    sync();
+  });
+})();
+</script>
+</body>
+</html>
